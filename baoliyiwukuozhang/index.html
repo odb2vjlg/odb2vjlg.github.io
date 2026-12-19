@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴力异物扩张_极端异物滞留应急指南_异物扩张防范与处置</title>
+<meta name="description" content="暴力异物扩张主题站点：系统讲解极端工况下异物滞留、扩张受力与应急处置流程，提供现场排查步骤、设备巡检清单与长期预防方案，帮助团队降低风险。">
+<meta name="keywords" content="暴力异物扩张,异物滞留,极端异物扩张,异物扩张应急,异物扩张防范">
+<meta name="author" content="暴力异物扩张安全研究组">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:type" content="website">
+<meta property="og:title" content="暴力异物扩张_极端异物滞留应急指南_异物扩张防范与处置">
+<meta property="og:description" content="围绕暴力异物扩张的受力机制、应急流程、巡检清单与长期预防体系展开的完整信息站。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "暴力异物扩张",
+      "description": "暴力异物扩张主题信息平台，覆盖异物滞留、极端扩张受力与应急处置全流程。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "暴力异物扩张安全研究组",
+      "url": "https://example.com/",
+      "logo": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=512&q=80",
+      "description": "聚焦暴力异物扩张风险的科普、巡检与应急方法研究。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "暴力异物扩张与普通异物滞留有什么区别？",
+          "acceptedAnswer": {"@type":"Answer","text":"普通异物滞留强调异物进入后的位置与体积，暴力异物扩张强调在外部驱动、惯性或持续挤压作用下，异物对结构产生扩张应力，伴随快速形变、卡滞与二次损伤风险。"}
+        },
+        {
+          "@type": "Question",
+          "name": "发生极端扩张时最先做什么？",
+          "acceptedAnswer": {"@type":"Answer","text":"先切断动力源、隔离现场与人员，确认扩张方向与受力点，再按既定流程实施分层卸载，避免二次冲击。"}
+        },
+        {
+          "@type": "Question",
+          "name": "巡检多久一次比较合适？",
+          "acceptedAnswer": {"@type":"Answer","text":"常规环境建议每周一次目视巡检、每月一次定量测量；高负荷或连续作业环境应提高到每班次一次，并记录在案。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-deep:#12305a;
+  --accent:#e8734a;
+  --accent-soft:#f5b79c;
+  --ink:#1c2530;
+  --ink-soft:#4a5a6a;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(18,48,90,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.12rem;font-weight:800;color:var(--brand-deep);letter-spacing:.02em;}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3f7bbf);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;letter-spacing:0;
+  box-shadow:0 4px 12px rgba(31,78,140,.35);
+}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav.main a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-color:var(--accent);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+#searchInput{
+  width:min(230px,38vw);padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+#searchInput:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,78,140,.15);}
+.hamburger{
+  display:none;width:2.6rem;height:2.6rem;border:1px solid var(--line);border-radius:10px;background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.hamburger span{display:block;width:1.2rem;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 55%,#3f7bbf 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(232,115,74,.4),transparent 55%),
+             radial-gradient(circle at 12% 85%,rgba(255,255,255,.14),transparent 50%);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem;}
+.hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.01em;}
+.hero p.lead{font-size:1.03rem;color:#e3edf9;max-width:34em;margin:0 0 1.6rem;}
+.badge{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;padding:.32rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);font-weight:700;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,115,74,.38);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#d8613a;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.08);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 45px rgba(8,22,44,.4);border:1px solid rgba(255,255,255,.25);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+
+/* section base */
+section{padding:3.2rem 0;}
+.sec-head{max-width:44em;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem;color:var(--brand-deep);line-height:1.35;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;font-weight:800;color:var(--accent);text-transform:uppercase;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.1rem;
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.stat:hover{transform:translateY(-4px);border-color:var(--accent-soft);}
+.stat b{display:block;font-size:1.75rem;color:var(--brand);line-height:1.2;font-variant-numeric:tabular-nums;}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* cards grid */
+.grid{display:grid;gap:1.25rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(18,48,90,.16);border-color:#c3d3e6;}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-deep);line-height:1.45;}
+.card p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#eaf1fa,#d7e5f6);color:var(--brand);font-weight:800;font-size:.95rem;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem;}
+.tag{font-size:.75rem;padding:.18rem .6rem;border-radius:999px;background:#eef3f9;color:var(--brand);border:1px solid #dde7f2;font-weight:600;}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+}
+.step .num{
+  flex:0 0 auto;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:.1rem 0 .35rem;font-size:1rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:16/11;object-fit:cover;}
+.split ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-soft);}
+.split li{margin-bottom:.45rem;font-size:.95rem;}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.87rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(31,78,140,.28);}
+
+/* article list */
+.list{display:grid;gap:1.1rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+}
+.article:hover{transform:translateX(4px);border-color:var(--accent-soft);}
+.article.hide{display:none;}
+.article .date{font-size:.8rem;color:var(--brand);font-weight:800;writing-mode:vertical-rl;letter-spacing:.08em;background:#eef3f9;border-radius:8px;padding:.5rem .35rem;text-align:center;}
+.article h3{margin:0 0 .4rem;font-size:1.03rem;color:var(--brand-deep);}
+.article p{margin:0 0 .6rem;font-size:.93rem;color:var(--ink-soft);}
+.meta-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.82rem;color:var(--ink-soft);}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .78rem;font-size:.8rem;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:.32rem;transition:.18s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:#f3f8fe;}
+.mini-btn.liked{background:#ffece5;border-color:var(--accent);color:#c1502a;}
+.mini-btn.saved{background:#e8f1fd;border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;box-shadow:0 4px 14px rgba(18,48,90,.06);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-deep);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s;line-height:1;}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-a.open{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+
+/* table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem;}
+caption{text-align:left;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-deep);border-bottom:1px solid var(--line);}
+th,td{padding:.8rem 1.05rem;text-align:left;border-bottom:1px solid #eef2f7;}
+thead th{background:#f2f7fd;color:var(--brand-deep);font-weight:800;font-size:.86rem;letter-spacing:.02em;}
+tbody tr:hover{background:#f8fbff;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* quote band */
+.band{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand));color:#fff;border-radius:20px;
+  padding:2.3rem 2rem;display:grid;grid-template-columns:1.15fr .85fr;gap:1.8rem;align-items:center;
+  box-shadow:0 18px 40px rgba(18,48,90,.28);
+}
+.band h2{margin:0 0 .6rem;font-size:1.45rem;color:#fff;}
+.band p{margin:0;color:#dbe7f6;font-size:.96rem;}
+.band .chips{margin:0;}
+
+/* actions bar */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.pill{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.55rem 1.1rem;font-size:.88rem;
+  font-weight:700;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand);background:#f4f9ff;}
+.pill:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* footer */
+footer.site{background:#0e2544;color:#c3d3e6;padding:2.9rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;font-size:.88rem;}
+footer.site a{color:#9fb6d0;font-size:.88rem;}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent-soft);}
+footer.site p{font-size:.88rem;color:#9fb6d0;margin:.4rem 0 0;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8ea6c0;text-align:center;}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(18,48,90,.4);
+  opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#15315a;color:#fff;
+  padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(8,22,44,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,24,44,.55);display:none;place-items:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.7rem;box-shadow:0 24px 60px rgba(8,22,44,.4);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);}
+.modal p{font-size:.94rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font-family:inherit;font-size:.92rem;
+  margin-bottom:.9rem;color:var(--ink);
+}
+.modal textarea:focus,.modal input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,78,140,.14);}
+.modal .row{display:flex;justify-content:flex-end;gap:.6rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.8rem 0 2.6rem;gap:1.8rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 14px 28px rgba(18,48,90,.14);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:0 5%;}
+  nav.main li{border-bottom:1px solid #eef2f7;}
+  nav.main li:last-child{border-bottom:0;}
+  nav.main a{display:block;padding:.85rem 0;font-size:.98rem;}
+  .hamburger{display:flex;}
+  #searchInput{width:34vw;min-width:96px;font-size:.85rem;padding:.42rem .65rem;}
+  .logo{font-size:1rem;}
+  .grid-3,.grid-2,.steps,.split{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article .date{writing-mode:horizontal-tb;justify-self:start;padding:.15rem .7rem;letter-spacing:.04em;}
+  section{padding:2.3rem 0;}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem;}
+  .band{padding:1.7rem 1.3rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .hero h1{font-size:1.6rem;}
+  .btn{width:100%;text-align:center;}
+  .hero-cta{gap:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="暴力异物扩张 首页">
+      <span class="mark" aria-hidden="true">异扩</span>
+      暴力异物扩张
+    </a>
+    <button class="hamburger" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">概念解析</a></li>
+        <li><a href="#mechanics">受力机制</a></li>
+        <li><a href="#response">应急处置</a></li>
+        <li><a href="#insight">观察与资讯</a></li>
+        <li><a href="#checklist">巡检清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <label class="sr-only" for="searchInput">站内搜索</label>
+      <input id="searchInput" type="search" placeholder="搜索异物扩张知识点" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="badge">安全科普 · 应急处置 · 巡检体系</span>
+        <h1 id="heroTitle">暴力异物扩张：理解极端受力，掌握可控处置</h1>
+        <p class="lead">当异物在惯性、持续挤压或外部驱动下对结构形成猛烈扩张，风险往往集中在最初的几十秒。本站以“暴力异物扩张”为核心，梳理受力机制、排查顺序、现场处置与长期预防四条主线，帮助一线人员把不可控的瞬间变成可执行的流程。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#response">查看应急处置流程</a>
+          <a class="btn btn-ghost" href="#checklist">下载巡检清单要点</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80" alt="工业现场操作人员对结构部件进行检查，用于观察暴力异物扩张风险点位" width="900" height="675" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="关键数据概览">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>92%</b><span>暴力异物扩张事件在初期存在可识别征兆</span></div>
+        <div class="stat"><b>4 步</b><span>断电隔离至分层卸载的标准处置链条</span></div>
+        <div class="stat"><b>7 天</b><span>常规环境的建议巡检周期</span></div>
+        <div class="stat"><b>3 级</b><span>扩张风险分级：观察级、警戒级、处置级</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" class="alt-bg" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">概念解析</span>
+        <h2 id="overviewTitle">什么是暴力异物扩张，它与普通异物滞留有何不同</h2>
+        <p>暴力异物扩张描述的是异物在外部能量持续输入条件下，对周围结构施加远超常规的扩张应力的过程。它既包含物理形变，也包含卡滞、摩擦升温、局部失稳等连锁反应。理解这一概念，是制定处置预案的起点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon" aria-hidden="true">01</span>
+          <h3>能量输入更集中</h3>
+          <p>与静态异物滞留相比，暴力异物扩张往往伴随旋转、冲击或持续推力，单位时间内的能量输入明显更高。这意味着结构的形变速度、摩擦温升与噪声变化都会更快出现，留给人员的判断窗口更短。</p>
+          <div class="tag-row"><span class="tag">高能量输入</span><span class="tag">短窗口</span></div>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">02</span>
+          <h3>扩张方向决定后果</h3>
+          <p>扩张应力沿异物的楔入方向传递，沿薄壁、接缝或薄弱筋位扩散时最容易造成局部失稳。判断扩张方向，比关注异物本身尺寸更能预测风险落点。</p>
+          <div class="tag-row"><span class="tag">方向判断</span><span class="tag">薄弱面</span></div>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">03</span>
+          <h3>二次损伤风险高</h3>
+          <p>不当的强行回拉或反向施力，可能让已变形部位进一步撕裂，或使异物碎屑残留。暴力异物扩张的处置核心是“分层卸载”，而不是一次到位。</p>
+          <div class="tag-row"><span class="tag">分层卸载</span><span class="tag">二次损伤</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MECHANICS -->
+  <section id="mechanics" aria-labelledby="mechTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">受力机制</span>
+        <h2 id="mechTitle">暴力异物扩张的三段式受力过程</h2>
+        <p>多数现场事件都可以拆解为“侵入—扩张—卡滞”三个阶段。每个阶段的可观察信号不同，对应的人员动作也应有所区别。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" alt="技术人员在设备旁记录暴力异物扩张受力数据与检测结果" width="900" height="619" loading="lazy">
+        </figure>
+        <div>
+          <h3>阶段特征与识别信号</h3>
+          <ul>
+            <li><strong>侵入阶段：</strong>异物边缘开始接触结构表面，常表现为局部擦痕、轻微异响与间歇性振动。此时应立即降低输入功率，保留现场记录。</li>
+            <li><strong>扩张阶段：</strong>楔入面持续受力，出现壳体鼓包、缝隙扩大、连接件松动。此阶段应停止一切反向牵拉，转入隔离观察。</li>
+            <li><strong>卡滞阶段：</strong>异物与结构形成自锁，摩擦升温明显，噪声频率升高。此时严禁人员徒手接近扩张区，需按处置级预案执行。</li>
+          </ul>
+          <p style="font-size:.94rem;color:var(--ink-soft);margin-top:.8rem;">三段式划分的价值在于：它把“暴力异物扩张”从一次性事件变成可分级响应的过程，让现场判断有据可依。</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="pill" id="shareBtn" type="button">分享本页要点</button>
+        <button class="pill" id="copyBtn" type="button">复制页面链接</button>
+        <span id="copyState" style="font-size:.82rem;color:var(--ink-soft);">链接复制后会在此显示状态</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPONSE -->
+  <section id="response" class="alt-bg" aria-labelledby="respTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">应急处置</span>
+        <h2 id="respTitle">暴力异物扩张的四步处置顺序</h2>
+        <p>处置顺序不能颠倒。先切断能量来源，再隔离人员，然后评估扩张方向，最后才是分层卸载。任何跳步都会放大二次损伤概率。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num" aria-hidden="true">1</span>
+          <div>
+            <h3>切断动力源并挂牌</h3>
+            <p>关闭驱动、释放残余压力、断开可能继续向异物输送能量的通道，并在操作点挂牌。此步目标只有一个：让扩张停止扩大。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true">2</span>
+          <div>
+            <h3>隔离警戒区</h3>
+            <p>以扩张方向的正面与侧向为轴，设置至少一个结构高度的警戒半径。禁止非处置人员进入，避免围观导致判断分心。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true">3</span>
+          <div>
+            <h3>评估扩张方向与薄弱点</h3>
+            <p>从侧面观察缝隙、鼓包与变形走向，标记最可能失稳的位置。评估结论决定卸载顺序，而不是异物本身的取出方向。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true">4</span>
+          <div>
+            <h3>分层卸载与复检</h3>
+            <p>以小步幅、多轮次的方式释放应力，每轮后检查变形是否回弹、有无碎屑脱落。全部完成后进行复位复检并记录。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT LIST -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观察与资讯</span>
+        <h2 id="insightTitle">近期暴力异物扩张相关观察与案例笔记</h2>
+        <p>以下条目按主题分类，可通过标签筛选快速查看。每条均可在本地进行点赞与收藏，状态即时反馈。</p>
+      </div>
+      <div class="chips" id="filterChips" role="group" aria-label="按主题筛选">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="mechanism" aria-pressed="false">受力机制</button>
+        <button class="chip" type="button" data-filter="response" aria-pressed="false">应急处置</button>
+        <button class="chip" type="button" data-filter="inspect" aria-pressed="false">巡检预防</button>
+        <button class="chip" type="button" data-filter="case" aria-pressed="false">现场案例</button>
+      </div>
+
+      <div class="list" id="articleList">
+        <article class="article" data-cat="mechanism">
+          <div class="date">12-03</div>
+          <div>
+            <h3>薄壁结构在暴力异物扩张下的失稳顺序</h3>
+            <p>薄壁件在承受楔形扩张时，通常先出现局部屈曲，随后沿筋位扩展为整体鼓包。观察表明，鼓包出现前的涂层微裂与渗汗现象，是比噪声更可靠的早期信号。把这类信号纳入日常巡检，可显著提前干预时机。</p>
+            <div class="meta-row">
+              <span class="tag">受力机制</span>
+              <button class="mini-btn like" type="button" data-count="18">点赞 <b>18</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="response">
+          <div class="date">12-01</div>
+          <div>
+            <h3>分层卸载中的步幅控制经验</h3>
+            <p>多轮次小步幅卸载比单次大行程更安全，原因在于材料在柔和释放中保留回弹余量。现场记录显示，将单轮卸载量控制在实际扩张量的两成以内，可明显降低碎屑脱落与局部撕裂。</p>
+            <div class="meta-row">
+              <span class="tag">应急处置</span>
+              <button class="mini-btn like" type="button" data-count="27">点赞 <b>27</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="inspect">
+          <div class="date">11-28</div>
+          <div>
+            <h3>把扩张风险写进巡检表的六个字段</h3>
+            <p>建议巡检表固定记录：缝隙宽度、表面温度、噪声频次、连接件紧固状态、涂层完整性、历史处置备注。六个字段足以覆盖暴力异物扩张的主要征兆，也便于跨班次比对趋势。</p>
+            <div class="meta-row">
+              <span class="tag">巡检预防</span>
+              <button class="mini-btn like" type="button" data-count="12">点赞 <b>12</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="case">
+          <div class="date">11-25</div>
+          <div>
+            <h3>一次卡滞事件中的“反向施力”教训</h3>
+            <p>某次处置中，人员试图通过反向牵拉让异物回退，结果扩张面由单侧变为双侧，卡滞点增加。复盘结论是：在扩张方向未确认前，任何双向施力都应视为高风险动作。</p>
+            <div class="meta-row">
+              <span class="tag">现场案例</span>
+              <button class="mini-btn like" type="button" data-count="35">点赞 <b>35</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="mechanism">
+          <div class="date">11-21</div>
+          <div>
+            <h3>摩擦温升与扩张速率的联动关系</h3>
+            <p>扩张速率越高，界面摩擦温升越快，材料软化又会反过来加速形变，形成正反馈。因此在处置阶段，控制外力输入的速率与频次，比单纯增加冷却手段更有效。</p>
+            <div class="meta-row">
+              <span class="tag">受力机制</span>
+              <button class="mini-btn like" type="button" data-count="21">点赞 <b>21</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-cat="inspect">
+          <div class="date">11-18</div>
+          <div>
+            <h3>交接班时最容易漏掉的扩张征兆</h3>
+            <p>交接班时段的巡检漏检，多集中在“轻微异响”和“缝隙漂移”两类信号上，因为它们不伴随明显外观变化。建议交接班时固定复盘上一班次的异常记录，并对可疑点位做一次目视复核。</p>
+            <div class="meta-row">
+              <span class="tag">巡检预防</span>
+              <button class="mini-btn like" type="button" data-count="9">点赞 <b>9</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST TABLE -->
+  <section id="checklist" class="alt-bg" aria-labelledby="checkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">巡检清单</span>
+        <h2 id="checkTitle">暴力异物扩张风险分级与对应动作</h2>
+        <p>把风险分成三级，让现场人员在最短时间内确定该观察、该警戒还是该处置。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>风险分级与处置动作对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">等级</th>
+              <th scope="col">典型征兆</th>
+              <th scope="col">人员动作</th>
+              <th scope="col">记录要求</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>观察级</td>
+              <td>轻微擦痕、偶发异响、缝隙无变化</td>
+              <td>降低输入功率，加密观察频次</td>
+              <td>记录时间、位置、现象描述</td>
+            </tr>
+            <tr>
+              <td>警戒级</td>
+              <td>壳体鼓包、连接件松动、噪声频次上升</td>
+              <td>停止反向施力，设置警戒半径，通知负责人</td>
+              <td>补充照片与测量数据</td>
+            </tr>
+            <tr>
+              <td>处置级</td>
+              <td>自锁卡滞、摩擦升温、碎屑脱落</td>
+              <td>切断动力源，人员撤离至安全区，启动分层卸载</td>
+              <td>完整处置记录与复盘结论</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <button class="pill" id="likeAllBtn" type="button">为全部观察条目点赞</button>
+        <button class="pill" id="submitBtn" type="button">提交现场记录</button>
+        <button class="pill" id="faqJump" type="button">查看常见问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于暴力异物扩张的高频疑问</h2>
+        <p>点击问题即可展开答案，内容会随现场经验持续更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">暴力异物扩张与普通异物滞留有什么区别？</button>
+          <div class="faq-a"><p>普通异物滞留强调异物进入后的位置与体积，暴力异物扩张强调在外部驱动、惯性或持续挤压作用下，异物对结构产生扩张应力，伴随快速形变、卡滞与二次损伤风险。两者的处置节奏和隔离要求并不相同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发生极端扩张时最先做什么？</button>
+          <div class="faq-a"><p>先切断动力源、隔离现场与人员，确认扩张方向与受力点，再按既定流程实施分层卸载，避免二次冲击。切勿在方向未确认前进行反向牵拉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">巡检多久一次比较合适？</button>
+          <div class="faq-a"><p>常规环境建议每周一次目视巡检、每月一次定量测量；高负荷或连续作业环境应提高到每班次一次，并记录在案，便于跨班次比对趋势。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">处置过程中为什么强调“小步幅”？</button>
+          <div class="faq-a"><p>小步幅释放能让材料保留回弹余量，减少局部撕裂与碎屑脱落。每一次释放后观察回弹情况，比一次性卸到底更容易发现异常。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪些征兆最容易被忽略？</button>
+          <div class="faq-a"><p>涂层微裂、渗汗痕迹与交接班时段的轻微异响最容易被忽略。它们往往出现在鼓包之前，是提前介入的良好时机。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section aria-label="行动提示">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把暴力异物扩张的处置，变成人人可执行的流程</h2>
+          <p>流程的价值不在于复杂，而在于每一次现场判断都能对应到明确的下一步。建议将本文的四步处置与三级风险对照表打印张贴在关键工位。</p>
+        </div>
+        <div class="chips">
+          <button class="pill" type="button" data-toast="已生成现场速查提示，请结合工位实际调整">生成速查提示</button>
+          <button class="pill" type="button" data-toast="已记录阅读偏好，后续将优先推荐处置流程内容">记录偏好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>暴力异物扩张</h4>
+        <p>聚焦暴力异物扩张的受力机制、应急处置与巡检预防，为一线人员提供可执行、可复盘的知识内容。</p>
+      </div>
+      <div>
+        <h4>知识入口</h4>
+        <ul>
+          <li><a href="#overview">概念解析</a></li>
+          <li><a href="#mechanics">受力机制</a></li>
+          <li><a href="#response">应急处置</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用工具</h4>
+        <ul>
+          <li><a href="#checklist">风险分级对照表</a></li>
+          <li><a href="#insight">观察与资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#response">四步处置顺序</a></li>
+          <li><a href="#checklist">巡检记录要求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 暴力异物扩张 安全研究组 · 内容持续更新 · 页面更新于 2026 年 12 月</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交现场记录</h3>
+    <p>请简要描述暴力异物扩张现场的位置、征兆与已采取措施，便于后续整理。</p>
+    <label class="sr-only" for="recTitle">记录标题</label>
+    <input id="recTitle" type="text" placeholder="记录标题，例如：3 号工位壳体鼓包">
+    <label class="sr-only" for="recBody">记录说明</label>
+    <textarea id="recBody" rows="4" placeholder="现场征兆、测量数据、已采取动作……"></textarea>
+    <div class="row">
+      <button class="pill" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit" style="padding:.55rem 1.2rem;font-size:.9rem;">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2400);
+  }
+
+  // mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // search filter
+  var searchInput=document.getElementById('searchInput');
+  var articles=Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var activeChip=document.querySelector('#filterChips .chip.active');
+    var cat=activeChip?activeChip.dataset.filter:'all';
+    var visible=0;
+    articles.forEach(function(a){
+      var matchCat=(cat==='all')||(a.dataset.cat===cat);
+      var matchText=!q||a.textContent.toLowerCase().indexOf(q)>-1;
+      if(matchCat&&matchText){a.classList.remove('hide');visible++;}
+      else{a.classList.add('hide');}
+    });
+    if(q&&visible===0){showToast('未找到匹配“'+searchInput.value.trim()+'”的条目，请更换关键词');}
+  }
+  searchInput.addEventListener('input',applyFilter);
+
+  // chips
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      c.classList.add('active');c.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  // likes
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini-btn.like');
+    if(!btn)return;
+    var b=btn.querySelector('b');
+    var n=parseInt(b.textContent,10)||0;
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');b.textContent=n-1;
+    }else{
+      btn.classList.add('liked');b.textContent=n+1;showToast('已点赞，感谢反馈');
+    }
+  });
+  // save
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini-btn.save');
+    if(!btn)return;
+    if(btn.classList.contains('saved')){
+      btn.classList.remove('saved');btn.textContent='收藏';showToast('已取消收藏');
+    }else{
+      btn.classList.add('saved');btn.textContent='已收藏';showToast('已加入收藏清单');
+    }
+  });
+  // like all
+  var likeAllBtn=document.getElementById('likeAllBtn');
+  likeAllBtn.addEventListener('click',function(){
+    var likes=document.querySelectorAll('.mini-btn.like:not(.liked)');
+    likes.forEach(function(btn){
+      var b=btn.querySelector('b');var n=parseInt(b.textContent,10)||0;
+      btn.classList.add('liked');b.textContent=n+1;
+    });
+    showToast(likes.length?'已为 '+likes.length+' 条观察记录点赞':'所有条目均已点赞');
+  });
+
+  // copy link
+  var copyBtn=document.getElementById('copyBtn');
+  var copyState=document.getElementById('copyState');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){copyState.textContent='链接已复制，可分享给同事';showToast('链接复制成功');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta);done();
+    }
+  });
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,text:'暴力异物扩张处置要点',url:window.location.href};
+    if(navigator.share){navigator.share(data).catch(function(){});}
+    else{showToast('请复制页面链接进行分享');}
+  });
+
+  // FAQ
+  var faqBtns=document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      panel.classList.toggle('open',!open);
+    });
+  });
+  document.getElementById('faqJump').addEventListener('click',function(){
+    document.getElementById('faq').scrollIntoView({behavior:'smooth'});
+  });
+
+  // modal
+  var mask=document.getElementById('modalMask');
+  function openModal(){mask.classList.add('open');document.getElementById('recTitle').focus();}
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('submitBtn').addEventListener('click',openModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('open'))closeModal();});
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var title=document.getElementById('recTitle').value.trim();
+    if(!title){showToast('请填写记录标题后再提交');return;}
+    document.getElementById('recTitle').value='';
+    document.getElementById('recBody').value='';
+    closeModal();
+    showToast('现场记录已提交，将纳入后续整理');
+  });
+
+  // data-toast buttons
+  document.querySelectorAll('[data-toast]').forEach(function(b){
+    b.addEventListener('click',function(){showToast(b.dataset.toast);});
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>

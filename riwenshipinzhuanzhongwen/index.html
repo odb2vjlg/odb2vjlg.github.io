@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日文视频转中文幕字幕软件x字幕_日文视频中文字幕自动翻译工具_日文字幕识别与导出</title>
+<meta name="description" content="日文视频转中文幕字幕软件x字幕，支持日文语音识别、日语字幕实时翻译成中文、SRT/ASS导出与人工校对，适合动漫、影视、日企培训与短视频创作者。">
+<meta name="keywords" content="日文视频转中文幕字幕软件x字幕,日文视频中文字幕,日文字幕翻译软件,视频字幕识别,日文视频字幕制作">
+<meta name="robots" content="index,follow">
+<meta name="author" content="x字幕">
+<link rel="canonical" href="https://www.xizimu.example/">
+<meta property="og:title" content="日文视频转中文幕字幕软件x字幕">
+<meta property="og:description" content="日文视频转中文幕字幕软件x字幕，支持日语语音识别、字幕翻译、时间轴对齐与多格式导出。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f5bd0;
+  --brand-dark:#1e3f9e;
+  --brand-light:#e8efff;
+  --accent:#e2574c;
+  --ink:#1c2333;
+  --ink-2:#4a5468;
+  --line:#d9e0ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,51,99,.10);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:clamp(15px,1.05vw,17px);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--ink);
+  white-space:nowrap;
+}
+.logo .mark{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5b8cff);
+  color:#fff;font-size:.82rem;font-weight:800;letter-spacing:0;
+}
+.logo:hover{text-decoration:none}
+.logo .sub{font-weight:500;font-size:.7rem;color:var(--ink-2);letter-spacing:.12em}
+.nav-toggle{
+  margin-left:auto;display:none;width:44px;height:40px;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);font-size:1.15rem;line-height:1;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(91,140,255,.34),transparent 62%),
+    radial-gradient(700px 380px at 4% 110%,rgba(226,87,76,.16),transparent 60%),
+    linear-gradient(150deg,#16224a,#233a7a 52%,#1a2b58);
+  color:#f2f6ff;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.6rem,3.5vw,2.65rem);
+  line-height:1.32;margin:.6rem 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd68a}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  font-size:.8rem;font-weight:600;letter-spacing:.06em;color:#dce6ff;
+}
+.hero p.lead{color:#cfdcff;font-size:1.02rem;margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:11px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(226,87,76,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 30px rgba(226,87,76,.4)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1rem}
+.hero-stats b{display:block;font-size:1.3rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#b9c9f2}
+.hero-visual{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:.9rem;box-shadow:0 18px 50px rgba(4,12,34,.4);
+}
+.hero-visual img{border-radius:12px}
+.caption{font-size:.78rem;color:#a8bbea;margin:.6rem .3rem 0}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem);line-height:1.35;margin:0 0 .7rem}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+/* feature cards */
+.feat{padding:1.35rem 1.3rem;position:relative;transition:transform .2s,box-shadow .25s,border-color .2s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(31,51,99,.14);border-color:#b9caff}
+.feat .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.05rem;font-weight:800;margin-bottom:.7rem;
+}
+.feat p{color:var(--ink-2);margin:.35rem 0 0;font-size:.95rem}
+
+/* workflow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;
+  position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:.82rem;font-weight:800;color:var(--brand);
+  letter-spacing:.1em;margin-bottom:.5rem;
+}
+.step p{color:var(--ink-2);font-size:.93rem;margin:.3rem 0 0}
+
+/* filter + list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,208,.3)}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);min-width:14rem;font-size:.92rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,91,208,.18)}
+.article-list{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.article-card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,51,99,.15)}
+.article-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfe7fb}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.article-card:hover .thumb img{transform:scale(1.06)}
+.article-card .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  padding:.22rem .6rem;border-radius:6px;background:var(--brand-light);color:var(--brand-dark);
+}
+.article-card h3{font-size:1.02rem;margin:0;line-height:1.45}
+.article-card p{color:var(--ink-2);font-size:.9rem;margin:0}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7a869c;margin-top:auto}
+.card-actions{display:flex;gap:.4rem;border-top:1px solid var(--line);padding:.6rem 1.05rem;background:#fbfcff}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:8px;padding:.3rem .6rem;font-size:.8rem;color:var(--ink-2);font-weight:600;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act[aria-pressed="true"].like{background:#ffe9e7;border-color:var(--accent);color:#b5342b}
+.act[aria-pressed="true"].fav{background:#fff6dd;border-color:#e0a824;color:#8a5f00}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.8rem .95rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:none}
+td strong{color:var(--ink)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.95rem 1.1rem;background:#fff;border:none;text-align:left;
+  font-weight:700;font-size:.97rem;color:var(--ink);
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .sign{flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.95rem;line-height:1;transition:transform .22s,background .2s,color .2s}
+.faq-item.open .sign{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a div{padding:0 1.1rem 1rem}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(130deg,#1d2c5c,#2f5bd0 78%);
+  color:#eef3ff;border-radius:18px;padding:clamp(1.6rem,3.4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 44px rgba(24,44,102,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#cfdcff;margin:0}
+.cta-band .search-box input{min-width:0;width:100%}
+.cta-band .search-box{flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#141d3a;color:#b6c3e4;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c4d0ec}
+.site-footer a:hover{color:#fff}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8d9dc4;
+}
+
+/* toast + modal + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:#181f36;color:#fff;padding:.72rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(10,16,40,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,20,44,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:100;backdrop-filter:blur(3px);
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(9,17,42,.4);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-dark)}
+.modal-box textarea{width:100%;min-height:88px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;color:var(--ink);resize:vertical}
+.modal-box input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font:inherit;color:var(--ink);margin-bottom:.6rem}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.backtop.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.backtop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3,.article-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;flex-basis:100%;margin-left:0;padding-bottom:.8rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.68rem .8rem}
+  .nav-bar{flex-wrap:wrap;padding:.5rem 0}
+  .g2,.g3,.g4,.article-list,.flow,.hero-stats{grid-template-columns:1fr}
+  .hero-stats{gap:.6rem;text-align:left}
+  .search-box{width:100%}
+  .search-box input{width:100%;min-width:0}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  .section-pad{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="x字幕 首页">
+      <span class="mark">x字</span>
+      <span>x字幕<span class="sub">日文视频转中文幕字幕软件</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#flow">工作流程</a></li>
+        <li><a href="#guides">实战指南</a></li>
+        <li><a href="#compare">方案对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">咨询投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">日语语音识别 · 中文字幕翻译 · 时间轴对齐</span>
+        <h1>日文视频转中文幕字幕软件 <em>x字幕</em>：让日语内容一键变成可读中文</h1>
+        <p class="lead">
+          x字幕是一款面向创作者、影视翻译团队与企业培训部门的日文视频转中文幕字幕软件。导入视频或音频后，系统先完成日语语音识别，再结合语境把台词翻译成自然中文，自动生成时间轴并支持逐句校对，最后导出 SRT、ASS、VTT 等格式，直接用于剪辑与发布。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看实战指南</a>
+          <a class="btn btn-ghost" href="#features">了解核心能力</a>
+        </div>
+        <div class="hero-stats" aria-label="x字幕关键数据">
+          <div><b>96.4%</b><span>日语识别准确率均值</span></div>
+          <div><b>38 种</b><span>支持导出与导出格式组合</span></div>
+          <div><b>4.2×</b><span>相较手工听译提速</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=960&q=70" alt="剪辑师在电脑前使用日文视频转中文幕字幕软件处理日文访谈素材并校对中文字幕" width="960" height="640" loading="eager">
+        <figcaption class="caption">x字幕工作台：日文台词识别、中文字幕翻译与时间轴微调在同一界面完成。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap section-pad">
+      <div class="sec-head">
+        <span class="kicker">核心能力</span>
+        <h2 id="features-title">一套为日文视频中文字幕打造的完整处理链路</h2>
+        <p>从日语口语识别到中文字幕定稿，x字幕把通常分散在多个工具里的步骤合并到同一条流水线中，减少反复导入导出造成的字幕错行与时间轴漂移。</p>
+      </div>
+      <div class="grid g3">
+        <article class="panel feat">
+          <div class="ico" aria-hidden="true">音</div>
+          <h3>日语语音识别</h3>
+          <p>兼顾关东标准语与关西腔的识别模型，对敬语、自称、语气词做专门标注。访谈、纪录片、课程录播中的连续日语口播能被切分成语义完整的字幕片段，不会把一句话硬拆成三段。</p>
+        </article>
+        <article class="panel feat">
+          <div class="ico" aria-hidden="true">译</div>
+          <h3>中文字幕翻译</h3>
+          <p>在识别文本基础上做中日对照翻译，术语库可自定义：动漫角色名、产品型号、专有名词保持统一译法。译文默认控制在每行 16 至 18 个汉字，符合常见日文字幕排版习惯。</p>
+        </article>
+        <article class="panel feat">
+          <div class="ico" aria-hidden="true">轴</div>
+          <h3>时间轴智能对齐</h3>
+          <p>按语音停顿、镜头切换与背景乐起伏自动切分时间码，遇到叠词、喊话、旁白混录等场景会自动标记“需人工确认”，避免字幕提前出现或拖尾。</p>
+        </article>
+        <article class="panel feat">
+          <div class="ico" aria-hidden="true">校</div>
+          <h3>双语校对模式</h3>
+          <p>左侧日文原文、右侧中文译文、下方波形与时间轴三栏并排。点击任一词句即可在波形上定位，改完后时间码同步刷新，适合团队分工二次校对。</p>
+        </article>
+        <article class="panel feat">
+          <div class="ico" aria-hidden="true">出</div>
+          <h3>多格式导出</h3>
+          <p>支持 SRT、ASS、VTT、TXT 双语对照及纯中文版本，可设置字号、描边、边距与安全框，导出前自动检查空行、重叠字幕与超长行。</p>
+        </article>
+        <article class="panel feat">
+          <div class="ico" aria-hidden="true">词</div>
+          <h3>术语与风格库</h3>
+          <p>为不同项目建立独立词库：影视口语风、新闻书面风、培训讲解风各自对应不同的句式偏好，x字幕会在翻译阶段自动套用，减少逐句改稿的时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flow-title">
+    <div class="wrap section-pad">
+      <div class="sec-head">
+        <span class="kicker">工作流程</span>
+        <h2 id="flow-title">四步完成日文视频转中文字幕</h2>
+        <p>真实项目里最耗时的并不是翻译本身，而是反复对时间轴与格式返工。x字幕把流程压缩成四步，每一步都有可回退的中间结果。</p>
+      </div>
+      <div class="flow">
+        <article class="step">
+          <h3>导入素材</h3>
+          <p>拖入 mp4、mov、mkv 或分离的音轨文件，软件自动读取帧率与分辨率，并把已有日文字幕轨作为参考输入，减少识别偏差。</p>
+        </article>
+        <article class="step">
+          <h3>识别与切分</h3>
+          <p>执行日语语音识别，按停顿与语气生成初步字幕块。系统会优先保证语义完整，宁可行数多一点，也不把动词从句尾截断。</p>
+        </article>
+        <article class="step">
+          <h3>翻译与校准</h3>
+          <p>套用项目词库生成中文字幕，进入双语校对视图逐句修正。遇到专有名词或敬语语气，可直接引用候选译法替换。</p>
+        </article>
+        <article class="step">
+          <h3>导出与复用</h3>
+          <p>一键导出 SRT 或 ASS 交给剪辑软件，也可同时生成双语对照稿用于审片、字幕组内部流转与后续复用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap section-pad">
+      <div class="sec-head">
+        <span class="kicker">实战指南</span>
+        <h2 id="guides-title">日文视频中文字幕制作场景与技巧</h2>
+        <p>不同题材的日语内容，字幕难点差别很大。下面按标签筛选查看针对动漫、访谈、课程、企业培训等场景的处理方法，可直接用关键词过滤快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按场景标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="动漫" aria-pressed="false">动漫</button>
+          <button class="chip" data-filter="访谈" aria-pressed="false">访谈</button>
+          <button class="chip" data-filter="课程" aria-pressed="false">课程</button>
+          <button class="chip" data-filter="培训" aria-pressed="false">企业培训</button>
+          <button class="chip" data-filter="短视频" aria-pressed="false">短视频</button>
+        </div>
+        <div class="search-box">
+          <label class="sr" for="guideSearch">搜索字幕技巧</label>
+          <input id="guideSearch" type="search" placeholder="搜索：时间轴 / 术语库 / 校对…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article-card" data-tag="动漫">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=720&q=70" alt="动漫画面截图，用于演示日文视频转中文幕字幕软件处理角色台词" width="720" height="405" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">动漫</span>
+            <h3>动漫角色台词的语气还原</h3>
+            <p>日语角色常使用省略主语、语尾变化与语气助词表达情绪。使用 x字幕时建议把台词长度上限压到 15 字，并在校对阶段优先处理喊话与内心独白段落，避免几层字幕同时出现。</p>
+            <div class="card-meta"><span>阅读约 6 分钟</span><span>更新于 2026-11</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-like="0" aria-pressed="false">👍 <span>24</span></button>
+            <button class="act fav" aria-pressed="false">★ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="访谈">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=720&q=70" alt="录音棚内的日语访谈录音，配合日文视频转中文幕字幕软件生成中文字幕" width="720" height="405" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">访谈</span>
+            <h3>长句访谈的断句与轮次标注</h3>
+            <p>访谈对象常有长段落连续发言，识别出的字幕块往往超过三行。建议开启“最长 18 字自动续行”，并在说话人切换处插入标记，方便后期与画面中的提问镜头对齐。</p>
+            <div class="card-meta"><span>阅读约 7 分钟</span><span>更新于 2026-10</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-like="0" aria-pressed="false">👍 <span>18</span></button>
+            <button class="act fav" aria-pressed="false">★ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="课程">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=720&q=70" alt="学习者在笔记本电脑前整理日语课程笔记并制作中文字幕" width="720" height="405" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">课程</span>
+            <h3>日语教学录播的字幕要点</h3>
+            <p>课程场景中术语重复率高，先在词库里录入专业词汇与中文对应译法，可让整节课的字幕保持一致。板书与屏幕共享内容需要单独做提示字幕，避免与讲解口播重叠。</p>
+            <div class="card-meta"><span>阅读约 5 分钟</span><span>更新于 2026-09</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-like="0" aria-pressed="false">👍 <span>31</span></button>
+            <button class="act fav" aria-pressed="false">★ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="培训">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=720&q=70" alt="企业会议室中播放日文培训录像并展示中文字幕" width="720" height="405" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">企业培训</span>
+            <h3>日企培训录像的合规字幕处理</h3>
+            <p>企业内训涉及产品名称、流程编号与安全提示，字幕必须与书面文件一致。建议导出双语版本交由业务方确认，再输出纯中文字幕嵌入课件，减少返工。</p>
+            <div class="card-meta"><span>阅读约 6 分钟</span><span>更新于 2026-08</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-like="0" aria-pressed="false">👍 <span>12</span></button>
+            <button class="act fav" aria-pressed="false">★ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="短视频">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=720&q=70" alt="竖屏短视频制作场景，使用日文字幕软件快速生成中文配音字幕" width="720" height="405" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">短视频</span>
+            <h3>竖屏日语短视频的高效出字</h3>
+            <p>短视频节奏快，字幕往往要逐词跳出。x字幕支持按语句关键字切分时间码并导出逐词时间信息，配合剪辑软件即可做出逐字高亮的动态字幕效果。</p>
+            <div class="card-meta"><span>阅读约 4 分钟</span><span>更新于 2026-11</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-like="0" aria-pressed="false">👍 <span>27</span></button>
+            <button class="act fav" aria-pressed="false">★ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="访谈 动漫">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b?auto=format&fit=crop&w=720&q=70" alt="创作者在双屏工作站上校对日文视频的中文字幕时间轴" width="720" height="405" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">动漫 · 访谈</span>
+            <h3>角色访谈类节目的字幕规范</h3>
+            <p>声优访谈常混入角色台词引用，需要区分“本人发言”与“角色发言”。通过自定义标签给两类内容设定不同字体颜色，导出 ASS 后即可保留样式差异。</p>
+            <div class="card-meta"><span>阅读约 7 分钟</span><span>更新于 2026-10</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-like="0" aria-pressed="false">👍 <span>21</span></button>
+            <button class="act fav" aria-pressed="false">★ 收藏</button>
+            <button class="act copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有匹配的字幕技巧，换个关键词或清空筛选试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compare-title">
+    <div class="wrap section-pad">
+      <div class="sec-head">
+        <span class="kicker">方案对比</span>
+        <h2 id="compare-title">三种日文字幕制作方式的取舍</h2>
+        <p>选择日文视频转中文幕字幕软件时，真正需要比较的是时间成本、可控性与交付质量。下表按常见项目类型对比手工听译、通用翻译工具与 x字幕的处理结果。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr">日文字幕制作三种方式对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">人工听译</th>
+              <th scope="col">通用翻译工具</th>
+              <th scope="col">x字幕</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>时间轴处理</strong></td>
+              <td>需逐句手动打点，节奏完全依赖个人经验</td>
+              <td>通常只给文本，不生成时间码</td>
+              <td>自动切分并给出可微调的时间轴，支持批量偏移</td>
+            </tr>
+            <tr>
+              <td><strong>译法一致性</strong></td>
+              <td>依赖译者记忆与项目词表</td>
+              <td>长片中容易出现同一术语多译</td>
+              <td>项目级术语库贯穿全程，导出前统一校验</td>
+            </tr>
+            <tr>
+              <td><strong>校对效率</strong></td>
+              <td>需在播放器与文档间来回切换</td>
+              <td>缺少原文与译文对照视图</td>
+              <td>双语三栏校对，点击即定位波形</td>
+            </tr>
+            <tr>
+              <td><strong>格式适配</strong></td>
+              <td>需手动调整字号描边</td>
+              <td>多为纯文本输出</td>
+              <td>SRT、ASS、VTT 与双语稿一次导出</td>
+            </tr>
+            <tr>
+              <td><strong>适合场景</strong></td>
+              <td>高价值影视译制、需要精细表演还原</td>
+              <td>仅需了解大意的内部参考</td>
+              <td>动漫、访谈、课程、企业培训等成片交付</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g2" style="margin-top:1.2rem">
+        <article class="panel feat">
+          <h3>字幕质量的自检清单</h3>
+          <p>导出前建议逐项确认：是否存在单行超过 18 个汉字的字幕、是否有两行字幕时间重叠、片尾是否残留未校对片段、术语表中的专有名词是否全部命中。x字幕会在导出面板中给出可点击的检查结果，逐条跳转到具体位置。</p>
+        </article>
+        <article class="panel feat">
+          <h3>团队协作与版本管理</h3>
+          <p>一个项目可以分配识别、翻译、校对三个角色，各自看到自己的待办段落。每次修改保留版本记录，审核通过后锁定，避免多人同时编辑造成时间轴错乱。导出的字幕文件会附带项目编号，方便与素材版本对应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="latest-title">
+    <div class="wrap section-pad">
+      <div class="sec-head">
+        <span class="kicker">动态与解析</span>
+        <h2 id="latest-title">x字幕近期更新与字幕行业观察</h2>
+        <p>围绕日文视频中文字幕的制作效率、格式兼容与术语管理，这里汇总近期值得关注的更新与解析，帮助你判断不同题材项目该采用哪种处理策略。</p>
+      </div>
+      <div class="grid g3">
+        <article class="panel feat">
+          <h3>方言识别模型升级</h3>
+          <p>新模型对关西腔、九州方言与含大量方言词汇的综艺素材做了专项优化，识别时会在文本中标注疑似方言词，方便译者在翻译阶段选择口语化表达而非书面直译。</p>
+        </article>
+        <article class="panel feat">
+          <h3>重叠对话自动拆层</h3>
+          <p>多人同时说话的镜头常导致字幕堆叠。新版本会根据语音分离结果把不同说话人的台词分到独立字幕层，导出 ASS 时自动对齐到不同位置，画面更清爽。</p>
+        </article>
+        <article class="panel feat">
+          <h3>长尾动词的译文优化</h3>
+          <p>日语中“确认、整理、交接”一类长尾动词在中文里往往对应多个说法。翻译引擎会结合上下文判断动作对象，给出更贴近原意的中文动词，而不是逐字替换。</p>
+        </article>
+        <article class="panel feat">
+          <h3>双语字幕的窄屏排版</h3>
+          <p>在手机上观看双语字幕容易拥挤。导出时可以选择“中文在上、日文在下”并压缩行距，或只在关键台词保留日文原句，兼顾学习与观看体验。</p>
+        </article>
+        <article class="panel feat">
+          <h3>术语库导入与共享</h3>
+          <p>支持以表格批量导入术语对的原文、译文与备注三列，导入后自动去重并提示冲突。团队内可共享词库版本，确保不同批次项目沿用同一套译法标准。</p>
+        </article>
+        <article class="panel feat">
+          <h3>与剪辑软件的无缝衔接</h3>
+          <p>导出时可直接按剪辑工程的时间码偏移量校准，避免素材裁掉片头后字幕整体错位。字幕文件还支持保留样式标签，导入后无需重新设置字体与位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap section-pad">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于日文视频转中文幕字幕软件的解答</h2>
+        <p>以下是使用 x字幕处理日文视频时最常被问到的若干问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日文视频里没有音轨，只有日文字幕文件，可以转中文吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。x字幕支持直接导入 SRT、ASS、VTT 格式的日文字幕文件，跳过语音识别直接进入翻译环节，保留原有时间码与字幕样式标签，适合已有日文字幕的番剧与影视素材。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">背景音乐很响的综艺素材，字幕识别会不会乱？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>系统会先做人声分离，再对分离后的语音轨道做识别。综艺中常见的音效、笑声与和声段落会被标注为低置信度片段，提示人工确认，避免把背景音乐里的歌词误当作台词。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文字幕翻译结果偏书面，想更口语化怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>在项目设置中把风格从“书面说明”切换为“影视口语”，并启用口语化选项，译文会减少生硬连接词、优先使用短句。也可以建立项目短语库，把高频表达固定为自己习惯的说法。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否导出中日双语字幕用于语言学习？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以导出双语对照的 SRT 与 ASS 文件。在 ASS 中可为两种语言设置不同字号与颜色，并分别放置在画面上下位置；同时还能导出纯文本对照稿，便于制作学习笔记。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">长视频处理到一半中断，需要从头再来吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>不需要。识别与翻译均按片段保存进度，重新打开项目后会从上次完成的片段继续。已校对的内容会锁定，不会在续跑时被覆盖。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队多人校对时如何避免改重？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>项目支持按章节或时间段分配任务，被他人占用的段落会显示占用标记。校对完成后进入待审核队列，审核通过才写入正式版本，冲突时以最新审核结果为准并保留历史记录。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap section-pad">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">开始你的第一个日文字幕项目</h2>
+          <p>留下邮箱获取 x字幕 试用包与日文字幕制作模板，或直接把素材情况告诉我们，我们会给出适合的识别与翻译参数建议。</p>
+        </div>
+        <form class="search-box" id="subscribeForm" novalidate>
+          <label class="sr" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">提交</button>
+          <button class="btn btn-line" type="button" id="openModalBtn">投稿与反馈</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>x字幕</h4>
+        <p>日文视频转中文幕字幕软件，专注日语语音识别、中文字幕翻译与时间轴校准，帮助创作者与团队把日语内容高效转换成可读、可审、可交付的中文字幕。</p>
+      </div>
+      <div>
+        <h4>功能导航</h4>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#flow">工作流程</a></li>
+          <li><a href="#guides">实战指南</a></li>
+          <li><a href="#compare">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门场景</h4>
+        <ul>
+          <li><a href="#guides">动漫字幕制作</a></li>
+          <li><a href="#guides">日语访谈听译</a></li>
+          <li><a href="#guides">课程录播字幕</a></li>
+          <li><a href="#guides">企业培训字幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与联系</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 x字幕 · 日文视频转中文幕字幕软件</span>
+      <span>擅长日文字幕识别、中文翻译与时间轴校对</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p id="modalDesc">告诉我们你正在处理的日文视频类型、时长和期望输出的字幕格式，我们会给出参数建议。</p>
+    <label class="sr" for="modalInput">联系邮箱</label>
+    <input id="modalInput" type="email" placeholder="联系邮箱">
+    <label class="sr" for="modalText">反馈内容</label>
+    <textarea id="modalText" placeholder="例如：30 分钟日文访谈，需要导出双语 SRT…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.article-card');
+  var searchInput = document.getElementById('guideSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (currentFilter === 'all') || tag.indexOf(currentFilter) !== -1;
+      var matchQ = !q || text.indexOf(q) !== -1 || tag.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞、收藏、复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      span.textContent = pressed ? n - 1 : n + 1;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      showToast(pressed ? '已取消点赞' : '已点赞，感谢支持');
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var fp = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', fp ? 'false' : 'true');
+      favBtn.textContent = fp ? '★ 收藏' : '★ 已收藏';
+      showToast(fp ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var titleEl = copyBtn.closest('.article-card').querySelector('h3');
+      var link = location.origin + location.pathname + '#guides';
+      var text = (titleEl ? titleEl.textContent : '日文字幕技巧') + ' ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          copyBtn.textContent = '✓ 已复制';
+          showToast('链接已复制到剪贴板');
+          setTimeout(function(){ copyBtn.textContent = '🔗 复制链接'; }, 1800);
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? (ans.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('提交成功，试用包与字幕模板已发送至 ' + v);
+    emailInput.value = '';
+  });
+
+  /* 投稿反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var openBtn = document.getElementById('openModalBtn');
+  var cancelBtn = document.getElementById('modalCancel');
+  var submitBtn = document.getElementById('modalSubmit');
+  function openModal(){ modal.classList.add('show'); document.getElementById('modalInput').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  cancelBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+  submitBtn.addEventListener('click', function(){
+    var text = (document.getElementById('modalText').value || '').trim();
+    if(!text){ showToast('请先填写反馈内容'); return; }
+    closeModal();
+    document.getElementById('modalText').value = '';
+    showToast('反馈已提交，我们会尽快回复');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var active = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('active', active);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xizimu.example/#website",
+      "url": "https://www.xizimu.example/",
+      "name": "x字幕",
+      "description": "日文视频转中文幕字幕软件，支持日语语音识别、中文字幕翻译、时间轴对齐与多格式导出。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.xizimu.example/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.xizimu.example/#org",
+      "name": "x字幕",
+      "url": "https://www.xizimu.example/",
+      "description": "面向动漫、访谈、课程与企业培训场景的日文字幕处理软件品牌。",
+      "areaServed": "CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "x字幕 日文视频转中文幕字幕软件",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows, macOS",
+      "description": "自动识别日文语音并翻译为中文字幕，生成可校对时间轴，导出 SRT、ASS、VTT 等格式。",
+      "featureList": [
+        "日语语音识别与语义切分",
+        "中文字幕翻译与术语库统一",
+        "时间轴自动对齐与波形校对",
+        "双语对照导出 SRT、ASS、VTT"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY",
+        "description": "提供免费试用与项目咨询"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "日文视频里没有音轨，只有日文字幕文件，可以转中文吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。x字幕支持导入 SRT、ASS、VTT 日文字幕文件，跳过语音识别直接进入翻译环节，保留原有时间码与样式标签。" }
+        },
+        {
+          "@type": "Question",
+          "name": "背景音乐很响的综艺素材，字幕识别会不会乱？",
+          "acceptedAnswer": { "@type": "Answer", "text": "系统先做人声分离再识别语音，低置信度片段会被标注并提示人工确认，避免把背景音乐中的歌词误判为台词。" }
+        },
+        {
+          "@type": "Question",
+          "name": "能否导出中日双语字幕用于语言学习？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以导出双语对照 SRT 与 ASS，ASS 中可为两种语言设置不同字号颜色与画面位置。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

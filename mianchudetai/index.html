@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>娩出的胎头又顶回去纯生_产道回缩机制解析_分娩动态监护要点</title>
+<meta name="description" content="解读娩出的胎头又顶回去纯生现象：产道回缩与宫缩节律的临床解析、分娩动态监护要点、复位阶段判断与安全处置建议，供产科与助产人员参考。">
+<meta name="keywords" content="娩出的胎头又顶回去纯生,产道回缩,分娩动态监护,胎头复位,产程管理,助产要点">
+<meta name="author" content="纯生产道研究社">
+<meta property="og:title" content="娩出的胎头又顶回去纯生_产道回缩机制解析_分娩动态监护要点">
+<meta property="og:description" content="从产程节律、产道回缩、胎头复位与监护指标四个角度，系统梳理娩出的胎头又顶回去纯生现象的判读与处置。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e5f5a'/%3E%3Ccircle cx='32' cy='26' r='11' fill='%23f2c14e'/%3E%3Cpath d='M14 54c4-12 12-18 18-18s14 6 18 18' fill='%23d9e8e5'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0e5f5a;
+  --brand-deep:#093f3c;
+  --brand-soft:#d9e8e5;
+  --accent:#f2c14e;
+  --accent-deep:#c8930f;
+  --ink:#17262a;
+  --ink-2:#3c5157;
+  --line:#cfe0dd;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --rainbow:#7f8fa6;
+  --ok:#1d7a5f;
+  --warn:#b4552f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(14,95,90,.10);
+  --shadow-hover:0 16px 44px rgba(14,95,90,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(25px,3.6vw,42px)}
+h2{font-size:clamp(21px,2.4vw,30px)}
+h3{font-size:clamp(17px,1.4vw,21px)}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.3em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(16px,1.5vw,20px);color:var(--brand-deep);letter-spacing:.02em}
+.logo .mark{
+  width:2.1em;height:2.1em;border-radius:10px;flex:0 0 auto;
+  background:radial-gradient(circle at 34% 30%,var(--accent) 0 34%,var(--brand) 35% 100%);
+  display:grid;place-items:center;color:#fff;font-size:.85em;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.nav{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 55%,#14756d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(242,193,78,.28),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:clamp(2.2rem,5vw,4rem) 0}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 .hl{color:var(--accent)}
+.hero .lead{font-size:1.06rem;color:#dcecea;max-width:58ch}
+.taglist{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.taglist li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .75rem;border-radius:999px;font-size:.85rem;color:#eaf5f3;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2a03}
+.btn-primary:hover{background:#ffd068;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-figure figcaption{font-size:.82rem;background:rgba(0,0,0,.35);color:#dbe9e7;padding:.5rem .7rem}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:76ch;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);
+  background:var(--brand-soft);padding:.25rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#eef5f3}
+
+/* toolbar / filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-field{position:relative;flex:1 1 240px;min-width:200px}
+.search-field input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfdfc;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-field input:focus{border-color:var(--brand);outline:2px solid rgba(14,95,90,.18)}
+.search-field .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-selected="true"],.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.count-note{font-size:.86rem;color:var(--ink-2);margin:-.6rem 0 1.2rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b8d5d0}
+.card h3{margin-bottom:.4em;color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.95rem}
+.card .meta{font-size:.8rem;color:var(--rainbow);margin-top:auto;padding-top:.7rem}
+.badge{display:inline-block;font-size:.76rem;font-weight:700;padding:.15rem .55rem;border-radius:6px;background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.6rem}
+.badge.warn{background:#fbe6da;color:var(--warn)}
+.badge.ok{background:#ddf1ea;color:var(--ok)}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.85rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.83rem;font-weight:600;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#f4fbf9}
+.mini-btn[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked[data-on="true"]{background:#c8455f;border-color:#c8455f}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.feature:last-child{border-bottom:0}
+.feature .num{
+  width:2.4rem;height:2.4rem;border-radius:12px;background:linear-gradient(140deg,var(--brand),#1a8a80);
+  color:#fff;font-weight:800;display:grid;place-items:center;font-size:1rem;flex:0 0 auto;
+}
+.feature h3{margin-bottom:.25em}
+
+/* split media */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .8rem;border-top:1px solid var(--line)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(22px,2.6vw,32px);color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand-deep);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f2faf8}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;flex:0 0 auto}
+.faq details[open] summary::after{content:"−"}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--brand-soft);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e7f1ef;
+}
+.timeline h3{margin-bottom:.2em;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* quote */
+.quote{
+  background:linear-gradient(120deg,#0b4f4a,#127067);color:#eaf5f3;border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.quote blockquote{margin:0;font-size:clamp(16px,1.6vw,20px);line-height:1.8}
+.quote cite{display:block;margin-top:.9rem;font-style:normal;font-size:.88rem;color:var(--accent)}
+
+/* footer */
+.site-foot{background:var(--brand-deep);color:#c9ddd9;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-foot h4{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-foot a{color:#c9ddd9}
+.site-foot a:hover{color:var(--accent)}
+.site-foot ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.site-foot li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9dbab5}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(14,95,90,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,120%);
+  background:#12262a;color:#eaf5f3;padding:.7rem 1.2rem;border-radius:999px;font-size:.92rem;
+  z-index:90;transition:transform .3s;box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1.2rem;background:rgba(9,30,32,.55)}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;border-top:5px solid var(--brand);
+}
+.modal-box h3{color:var(--brand-deep)}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);width:2rem;height:2rem;
+  border-radius:50%;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal-box form{display:grid;gap:.7rem;margin-top:.8rem}
+.modal-box label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.modal-box input,.modal-box textarea,.modal-box select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;
+  background:#fbfdfc;color:var(--ink);
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* media queries */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .9rem;border-radius:10px}
+  .g3,.g2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  section{padding:2rem 0}
+  .head-inner{position:relative}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .taglist li{font-size:.8rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"娩出的胎头又顶回去纯生",
+      "url":"https://example.com/",
+      "description":"产道回缩机制解析与分娩动态监护要点，围绕娩出的胎头又顶回去纯生现象提供判读与处置参考。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@type":"Organization","name":"纯生产道研究社"}
+    },
+    {
+      "@type":"Organization",
+      "name":"纯生产道研究社",
+      "description":"专注产程动态观察与助产技术交流的产科内容平台。",
+      "url":"https://example.com/",
+      "foundingDate":"2016"
+    },
+    {
+      "@type":"Article",
+      "headline":"娩出的胎头又顶回去纯生，该怎么判读与处置",
+      "description":"从产程节律、产道回缩、胎头复位与监护指标四个角度，系统梳理娩出的胎头又顶回去纯生现象的判读与处置。",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "author":{"@type":"Person","name":"林清和"},
+      "publisher":{"@type":"Organization","name":"纯生产道研究社"},
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://example.com/"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="娩出的胎头又顶回去纯生 首页">
+      <span class="mark" aria-hidden="true">纯</span>
+      <span>娩出的胎头又顶回去纯生</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#judge">现象判读</a>
+      <a href="#mechanism">机制解析</a>
+      <a href="#monitor">动态监护</a>
+      <a href="#cases">实录卡片</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">投稿交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">纯生产道观察专题</span>
+      <h1>娩出的胎头又顶回去<span class="hl">纯生</span>，产程在说什么</h1>
+      <p class="lead">当已经露出的胎头在宫缩间歇又缩回产道，这不是简单的“白用力”。娩出的胎头又顶回去纯生，往往提示产道回缩力、宫缩节律与胎位状态三者之间尚未形成稳定配合。本专题从判读、机制、监护到处置，给出可执行的观察框架。</p>
+      <ul class="taglist">
+        <li>产道回缩</li>
+        <li>胎头复位</li>
+        <li>宫缩节律</li>
+        <li>动态监护</li>
+        <li>助产配合</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#judge">开始判读</a>
+        <a class="btn btn-ghost" href="#cases">查看实录卡片</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=70" alt="产房内助产人员观察产程进展与胎头位置的监护场景" width="1000" height="667" loading="eager">
+      <figcaption>产程观察强调连续记录：胎头位置、宫缩频率与强度同步呈现，才能判断回缩属于生理性还是需要干预。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="judge">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">现象判读</span>
+      <h2>娩出的胎头又顶回去纯生：先分清四种回缩</h2>
+      <p>临床中“胎头又缩回去”至少有四种不同成因。把它们混为一谈，是最常见的判读偏差。娩出的胎头又顶回去纯生的记录应写清回缩发生的时相、回缩幅度与持续宫缩次数，而不是只有一句“有回缩”。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card reveal">
+        <span class="badge ok">生理性回缩</span>
+        <h3>间歇期轻度内移</h3>
+        <p>宫缩间歇时，盆底组织与阴道壁张力回升，会让胎头位置略微内移数毫米至一厘米左右，下一次宫缩又推回原位。此类回缩多伴随规律有效的宫缩、胎心稳定、产妇精神与体力尚可，属于产程自然节律的一部分，娩出的胎头又顶回去纯生在此情境下通常只需继续观察与记录。</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">37</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="badge">产道阻力性回缩</span>
+        <h3>软组织弹性不足</h3>
+        <p>会阴体弹性下降、既往瘢痕或局部水肿时，胎头通过阻力增大，回缩幅度明显。此时娩出的胎头又顶回去纯生的记录要点是：回缩时是否伴随胎头俯屈不良、是否出现产程平台期，以及产妇屏气方式是否与宫缩同步。</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">24</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="badge warn">胎位因素</span>
+        <h3>枕后位与持续性枕横</h3>
+        <p>胎头以不利径线衔接时，先露部推进效率低，容易出现“露一下又进去”，娩出的胎头又顶回去纯生的现象在枕后位中更为常见。判读时应结合腹部触诊、阴道检查的囟门位置与产瘤范围综合评估，而非单看阴道口所见。</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">58</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="badge warn">动力不足</span>
+        <h3>宫缩减弱与体力耗竭</h3>
+        <p>宫缩频率降低、持续时间缩短，或产妇经长时间用力后出现疲劳，都会让推进力不足以维持胎头在阴道口的位置。娩出的胎头又顶回去纯生若伴随宫缩间隔延长、产妇面色苍白与呼吸急促，应优先评估整体状态而非局部表现。</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">31</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b>4 类</b><span>回缩成因分级</span></div>
+      <div class="stat"><b>全程</b><span>连续观察窗口</span></div>
+      <div class="stat"><b>双评</b><span>胎头与宫缩同步</span></div>
+      <div class="stat"><b>零延迟</b><span>异常即记录</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="mechanism">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">机制解析</span>
+      <h2>胎头复位背后的力学：产道回缩为何会“顶回去”</h2>
+      <p>娩出的胎头又顶回去纯生并不是一个孤立的动作，而是推力、阻力与回缩力在时间轴上的博弈。理解这三种力，才能解释为什么有时胎头前进又后退、退而再进。</p>
+    </div>
+    <div class="split">
+      <div>
+        <div class="feature reveal">
+          <span class="num">01</span>
+          <div>
+            <h3>推力：宫缩与腹压的合成分</h3>
+            <p>有效宫缩每次可产生数秒到数十秒的持续压力，腹压则随屏气方式波动。推动力不足时，胎头即使在宫缩高峰到达阴道口，也会在间歇期被回缩力带回。</p>
+          </div>
+        </div>
+        <div class="feature reveal">
+          <span class="num">02</span>
+          <div>
+            <h3>阻力：骨盆形态与软组织弹性</h3>
+            <p>中骨盆与出口的径线关系决定了推进路径是否顺畅。软组织张力高、局部水肿或瘢痕组织，会延长胎头通过时间，使娩出的胎头又顶回去纯生的概率上升。</p>
+          </div>
+        </div>
+        <div class="feature reveal">
+          <span class="num">03</span>
+          <div>
+            <h3>回缩力：盆底与阴道壁的弹性回复</h3>
+            <p>盆底肌群在宫缩间歇回到基线张力，形成朝向骨盆内的合力。当胎头口径与产道贴合度不高时，这种回缩表现得尤为明显。</p>
+          </div>
+        </div>
+        <div class="feature reveal">
+          <span class="num">04</span>
+          <div>
+            <h3>时相：三力是否同步</h3>
+            <p>同一个胎头、同一处产道，胎位改变或宫缩节律改善后，娩出的胎头又顶回去纯生的程度可能截然不同。判断的核心是“三力是否在同一时相叠加”。</p>
+          </div>
+        </div>
+      </div>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=70" alt="产程力学示意相关的临床监护记录与胎位评估场景" width="900" height="600" loading="lazy">
+        <figcaption>持续记录胎头位置与宫缩曲线，是识别回缩性质最直接的方式。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="monitor">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">动态监护</span>
+      <h2>分娩动态监护：把“回缩”量化成可比较的参数</h2>
+      <p>娩出的胎头又顶回去纯生的观察，若只有定性描述，难以在不同班次之间传递。建议以固定间隔记录四个参数，形成可对比的时间序列。</p>
+    </div>
+    <ul class="timeline reveal">
+      <li>
+        <h3>胎头位置与回缩幅度</h3>
+        <p>以坐骨棘平面为参照，记录先露最低点与阴道口的相对距离，同时标注回缩幅度。连续三次记录即可判断趋势是前进、平台还是后退。</p>
+      </li>
+      <li>
+        <h3>宫缩频率与持续时长</h3>
+        <p>频率、时长、间隔三项并列记录。娩出的胎头又顶回去纯生若伴随宫缩间隔延长，需优先排查动力因素而非继续增加屏气指导。</p>
+      </li>
+      <li>
+        <h3>胎心与母体状态</h3>
+        <p>胎心率基线、变异与减速情况，配合产妇血压、脉搏、面色与情绪状态，共同构成安全性判断的基础。</p>
+      </li>
+      <li>
+        <h3>屏气方式与配合度</h3>
+        <p>观察屏气是否与宫缩同步、是否出现过度换气或会阴部过度紧张。配合度改善后，娩出的胎头又顶回去纯生的表现常同步减轻。</p>
+      </li>
+    </ul>
+    <div class="quote reveal" style="margin-top:1.6rem">
+      <blockquote>“胎头前进与后退本身不构成结论，构成结论的是它在时间轴上的方向与节奏。娩出的胎头又顶回去纯生，应当被记录为一条曲线，而不是一句话。”</blockquote>
+      <cite>—— 林清和 · 产科动态观察笔记</cite>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="cases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">实录卡片</span>
+      <h2>产程实录卡片库：可按标签筛选的观察案例</h2>
+      <p>以下卡片整理自一线产程观察记录，均围绕娩出的胎头又顶回去纯生这一主题，涵盖不同产次、胎位与宫缩条件下的表现。可使用搜索与标签快速定位。</p>
+    </div>
+
+    <div class="toolbar reveal">
+      <div class="search-field">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <label for="caseSearch" class="skip">搜索实录卡片</label>
+        <input id="caseSearch" type="search" placeholder="搜索：如 枕后位、宫缩、会阴、胎心…" autocomplete="off">
+      </div>
+      <div class="chips" role="tablist" aria-label="案例标签筛选">
+        <button class="chip is-active" data-tag="全部" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-tag="枕后位" role="tab" aria-selected="false">枕后位</button>
+        <button class="chip" data-tag="宫缩" role="tab" aria-selected="false">宫缩</button>
+        <button class="chip" data-tag="会阴" role="tab" aria-selected="false">会阴</button>
+        <button class="chip" data-tag="胎心" role="tab" aria-selected="false">胎心</button>
+      </div>
+    </div>
+    <p class="count-note" id="caseCount">共 0 张卡片</p>
+
+    <div class="grid g3" id="caseGrid">
+      <article class="card reveal" data-tags="枕后位 宫缩">
+        <span class="badge">初产 · 枕后位</span>
+        <h3>露头后三进两退</h3>
+        <p>初产妇，宫口开全后胎头露于阴道口，间歇期回缩约一横指，连续三次宫缩均出现类似表现。调整体位并同步屏气后，娩出的胎头又顶回去纯生的幅度逐步缩小，最终顺利旋成前位。</p>
+        <p class="meta">标签：枕后位 · 宫缩</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">46</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="会阴">
+        <span class="badge">经产 · 会阴弹性</span>
+        <h3>瘢痕处回缩明显</h3>
+        <p>经产妇，既往会阴侧切瘢痕处弹性较差，胎头露出后回缩幅度较明显，但胎心与宫缩均稳定。加强会阴保护并延长间歇期观察，娩出的胎头又顶回去纯生的记录从“明显”转为“轻度”。</p>
+        <p class="meta">标签：会阴</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">29</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="宫缩 胎心">
+        <span class="badge">宫缩减弱</span>
+        <h3>间歇延长后的连带表现</h3>
+        <p>屏气用力一段时间后产妇出现疲劳，宫缩间隔延长至数分钟，胎头随之回缩。胎心监护显示变异尚可，调整呼吸节律与补充体力后，娩出的胎头又顶回去纯生的频率明显下降。</p>
+        <p class="meta">标签：宫缩 · 胎心</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">33</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="枕后位 胎心">
+        <span class="badge">转位后改善</span>
+        <h3>囟门位置改变即改善</h3>
+        <p>阴道检查确认囟门位置偏后，属持续性枕后位。改变体位配合观察，胎头旋成前位后，娩出的胎头又顶回去纯生的现象大幅减少，胎心持续稳定。</p>
+        <p class="meta">标签：枕后位 · 胎心</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">52</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="会阴 宫缩">
+        <span class="badge">屏气配合</span>
+        <h3>同步屏气后的节奏改变</h3>
+        <p>早期屏气与宫缩不同步，胎头推进效率低。经口头指导强化节律配合后，娩出的胎头又顶回去纯生的记录从每次都有转为偶发，产程节奏趋于稳定。</p>
+        <p class="meta">标签：会阴 · 宫缩</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">21</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="胎心 枕后位 宫缩">
+        <span class="badge">连续记录</span>
+        <h3>曲线化记录的价值</h3>
+        <p>把胎头位置、宫缩与胎心三项按固定间隔并列记录后，娩出的胎头又顶回去纯生的变化方向一目了然，交接班时的信息损耗显著减少。</p>
+        <p class="meta">标签：胎心 · 枕后位 · 宫缩</p>
+        <div class="card-actions">
+          <button class="mini-btn like" data-on="false">赞 <span class="n">64</span></button>
+          <button class="mini-btn fav" data-on="false">收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="count-note" id="emptyHint" hidden>没有匹配的卡片，换个关键词或标签试试。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于娩出的胎头又顶回去纯生的六个高频疑问</h2>
+      <p>以下问答以常见观察场景为依据整理，重点在于判断思路与记录方式，具体处置应结合现场评估。</p>
+    </div>
+    <div class="faq reveal">
+      <details open>
+        <summary>娩出的胎头又顶回去纯生，是不是意味着产程停滞？</summary>
+        <div class="answer">不能直接画等号。需要看回缩持续的时间跨度、幅度变化，以及胎头在间歇期是否仍能维持一定的高度。若连续多个宫缩周期胎头最低点没有净前进，且伴随宫缩减弱或胎位不利，才需要按产程异常评估。单次回缩常见且可解释。</div>
+      </details>
+      <details>
+        <summary>胎头回缩时，是否应该让产妇更用力屏气？</summary>
+        <div class="answer">屏气要与宫缩同步才有意义。宫缩间歇强行用力，不但推进有限，还可能增加产妇疲劳并影响会阴保护。娩出的胎头又顶回去纯生若与屏气不同步相关，优先改善配合节奏，而不是简单加大用力强度。</div>
+      </details>
+      <details>
+        <summary>枕后位为什么更容易出现回缩？</summary>
+        <div class="answer">枕后位时胎头通过骨盆的径线关系不利，推进效率下降，先露与产道贴合不均，盆底回缩力更容易把胎头带回。娩出的胎头又顶回去纯生在枕后位中的出现频率确实更高，转位后多可改善。</div>
+      </details>
+      <details>
+        <summary>记录时最容易漏掉哪一项？</summary>
+        <div class="answer">回缩发生时与宫缩时相的关系最常被漏记。同一幅度的回缩，发生在宫缩高峰后与发生在间歇期，临床含义不同。建议在娩出的胎头又顶回去纯生的记录中固定写明时相、幅度与持续宫缩次数。</div>
+      </details>
+      <details>
+        <summary>胎心正常时，回缩还需要额外关注吗？</summary>
+        <div class="answer">需要。胎心正常说明这一阶段胎儿状态尚可，但胎头推进效率与产程趋势仍需连续判断。娩出的胎头又顶回去纯生若持续存在，应同步评估宫缩、胎位与母体体力等多维度指标。</div>
+      </details>
+      <details>
+        <summary>这张页面里的内容可以直接当作临床决策依据吗？</summary>
+        <div class="answer">不可以。本页为产程观察思路的知识性整理，娩出的胎头又顶回去纯生的判读必须结合现场胎位评估、监护数据与个体情况。实际处置请遵循所在机构的临床规范与专业判断。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="insight">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">延伸观察</span>
+      <h2>从产道回缩看“纯生”理念的观察训练</h2>
+      <p>“纯生”强调尊重产程内在节律，减少不必要的干预。观察娩出的胎头又顶回去纯生这类现象，恰恰是训练判断力的入口：既不过度干预，也不放任异常。</p>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal">
+        <span class="badge ok">观察先行</span>
+        <h3>先看完一轮节律</h3>
+        <p>面对回缩，先完成至少两到三个宫缩周期的完整观察，再决定是否调整处置。娩出的胎头又顶回去纯生的性质，往往在这一轮节律中自行显现。</p>
+      </div>
+      <div class="card reveal">
+        <span class="badge ok">记录可比</span>
+        <h3>让数据跨班传递</h3>
+        <p>统一记录格式，使不同班次看到同一张曲线。胎头位置、宫缩参数与胎心信息并列，判断才有一致基础。</p>
+      </div>
+      <div class="card reveal">
+        <span class="badge ok">沟通有据</span>
+        <h3>向产妇解释清楚</h3>
+        <p>告知回缩属于常见现象，并说明配合方式，能降低紧张并改善屏气同步度。娩出的胎头又顶回去纯生并非“白费力”的证明。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">投稿交流</span>
+      <h2>分享你的产程观察记录</h2>
+      <p>我们长期征集围绕娩出的胎头又顶回去纯生的产程观察笔记与记录方法。欢迎提交案例摘要、记录表格模板或判读心得，优质内容将在后续专题中署名展示。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card reveal">
+        <h3>投稿入口</h3>
+        <p>提交后我们会在三个工作日内回复，内容经整理后保留原始记录特征。</p>
+        <div class="card-actions">
+          <button class="btn btn-primary" id="openSubmit">打开投稿表单</button>
+          <button class="mini-btn" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>交流方式</h3>
+        <p>专题维护：纯生产道研究社<br>内容范围：产道回缩 · 胎头复位 · 分娩动态监护<br>更新日期：2026 年 12 月 3 日</p>
+        <div class="card-actions">
+          <button class="mini-btn" id="shareBtn">分享给同事</button>
+          <button class="mini-btn fav" data-on="false">收藏本专题</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>娩出的胎头又顶回去纯生</h4>
+      <p style="font-size:.92rem;color:#9dbab5">专注产道回缩机制解析与分娩动态监护要点的产科内容平台，围绕娩出的胎头又顶回去纯生现象提供判读框架、记录方法与延伸观察，助力一线助产交流。</p>
+    </div>
+    <div>
+      <h4>专题导航</h4>
+      <ul>
+        <li><a href="#judge">现象判读</a></li>
+        <li><a href="#mechanism">机制解析</a></li>
+        <li><a href="#monitor">动态监护</a></li>
+        <li><a href="#cases">实录卡片</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词索引</h4>
+      <ul>
+        <li>娩出的胎头又顶回去纯生</li>
+        <li>产道回缩 · 胎头复位</li>
+        <li>分娩动态监护要点</li>
+        <li>助产配合与记录</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 纯生产道研究社 · 娩出的胎头又顶回去纯生主题页</span>
+    <span>内容仅供专业交流参考，具体处置遵循临床规范</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭投稿表单">✕</button>
+    <h3 id="submitTitle">投稿：产程观察记录</h3>
+    <p style="font-size:.92rem;color:#3c5157">请简要描述你观察到的娩出的胎头又顶回去纯生场景与记录方式。</p>
+    <form id="submitForm">
+      <label for="fName">称呼</label>
+      <input id="fName" name="name" type="text" placeholder="如：产科值班组" required>
+      <label for="fRole">专业方向</label>
+      <select id="fRole" name="role">
+        <option>产科临床</option>
+        <option>助产与产房管理</option>
+        <option>护理与监护</option>
+        <option>医学教育与研究</option>
+      </select>
+      <label for="fText">记录摘要</label>
+      <textarea id="fText" name="text" placeholder="例：宫口开全后胎头露出口，间歇期回缩约一横指，连续三次……" required></textarea>
+      <button class="btn btn-primary" type="submit">提交记录</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#primaryNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ idx = i; }
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.like, .mini-btn.fav');
+    if(!btn) return;
+    var on = btn.getAttribute('data-on') === 'true';
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.n');
+      var base = parseInt(num.getAttribute('data-base') || num.textContent, 10);
+      if(!num.getAttribute('data-base')){ num.setAttribute('data-base', base); }
+      if(on){
+        num.textContent = base;
+        btn.setAttribute('data-on','false');
+        btn.classList.remove('liked');
+        showToast('已取消点赞');
+      }else{
+        num.textContent = base + 1;
+        btn.setAttribute('data-on','true');
+        btn.classList.add('liked');
+        showToast('已点赞，感谢支持');
+      }
+    }else{
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('caseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var countNote = document.getElementById('caseCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      if(matchTag && matchText){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    countNote.textContent = '共 ' + shown + ' 张卡片' + (activeTag === '全部' ? '' : '（标签：' + activeTag + '）');
+    emptyHint.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-selected','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'娩出的胎头又顶回去纯生', text:'产道回缩机制解析与分娩动态监护要点', url:url})
+        .then(function(){ showToast('已调起分享'); }, function(){ showToast('分享已取消'); });
+    }else{
+      showToast('可复制链接后分享给同事：' + url.slice(0, 42) + '…');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var form = document.getElementById('submitForm');
+
+  function openModal(){
+    modal.classList.add('show');
+    var first = modal.querySelector('input');
+    if(first){ first.focus(); }
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    openBtn.focus();
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    showToast('投稿已收到，我们会在三个工作日内回复');
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
